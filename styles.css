@@ -1,0 +1,118 @@
+body {
+    background-color: #EDEFEE;
+    font-family: "Markazi Text", serif;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+h1 {
+    font-size: 3 rem;
+}
+
+h2 {
+    font-size: 2 rem;
+}
+
+header > img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 350px;
+    margin-bottom: 1rem;
+}
+
+nav {
+    background-color: #6ba21f;
+    border-radius: 15px;
+    margin-bottom: 2rem;
+    margin-left: auto;
+    margin-right: auto;
+    width: 800px;
+}
+
+nav ul {
+    list-style: none;
+    text-align: center;
+    padding: 1.2rem;
+    margin: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 1.5rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.promotion {
+    color: white;
+    padding: 2rem;
+    border-radius: 15px;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://imgpx.com/xUH28uccib7h.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.promotion h1 {
+    margin-top: 0;
+}
+
+.promotion p {
+    font-size: 1.1rem;
+    line-height: 1.4;
+}
+
+.info-columns {
+    display: flex;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.info-columns article {
+    flex: 1;
+    background-color: #F8F9FA;
+    padding: 1.5rem;
+    border-radius: 15px;
+}
+
+.info-columns img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.info-columns p {
+    line-height: 1.5;
+}
+
+.info-columns a {
+    color: #0000EE;
+    font-weight: bold;
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #333;
+}
+
+footer img {
+    max-height: 80px;
+}
+
+footer p {
+    margin: 0;
+    text-align: right;
+}
+
